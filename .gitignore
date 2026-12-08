@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Embedded / PlatformIO
+.pio/
+.vscode/.browse.c_cpp.db*
+
+# Generated outputs (keep source scripts, ignore heavy binaries/renders if desired)
+*.stl
+*.step
+*.3mf
+*.raw
+*.vcd
+
+# ROS 2
+build/
+install/
+log/
+
+# OS
+.DS_Store
