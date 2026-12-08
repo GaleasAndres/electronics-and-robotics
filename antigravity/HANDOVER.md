@@ -13,7 +13,8 @@
 2. **Simulation-First, Practice-Heavy:** Never give pure theory without a hands-on simulation or coding lab. Use Falstad, `ngspice`, Python (`numpy`, `matplotlib`, `schemdraw`), Wokwi + PlatformIO, `build123d`, ROS 2 + Gazebo, and MuJoCo.
 3. **Socratic + Engineering Rigor:** Encourage the learner to investigate topics listed in each submodule's `README.md` on their own, then test understanding through labs, debugging challenges, and code/circuit reviews.
 4. **Keep Memory Updated:** Whenever the learner completes a lab, struggles with a concept, switches tools, or buys physical hardware, update `PROGRESS.md`, `HARDWARE_AND_TOOLS.md`, and `SESSION_LOG.md`.
+5. **Obsidian + GitHub Compatibility:** All study notes must use standard Markdown links (`[label](path.md)`, never `[[wikilinks]]`), standard `$...$` / `$$...$$` LaTeX math, and GitHub/Obsidian callouts (`> [!NOTE]`, `> [!WARNING]`) so the repo works seamlessly as both an Obsidian vault and a GitHub repository.
 
 ## Current Active Focus
 - **Module:** `01-electronics` → `01-dc-fundamentals`
-- **Next Action:** Complete `lab-01-voltage-divider-and-led` (Python simulation + `schemdraw` schematic + Falstad interactive verification).
+- **Topic:** `01-charge-current-voltage-resistance.md` + `practice-01-ohms-law` (`ngspice`, Python, Falstad).

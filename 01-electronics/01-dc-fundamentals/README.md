@@ -1,10 +1,7 @@
 # 01.1 — DC Fundamentals
 
 ## Topics to Investigate (In Order)
-1. **Charge, Current, Voltage, Resistance:**
-   - Current $I = \frac{dQ}{dt}$ (Amperes). Think: flow rate.
-   - Voltage $V$ (Volts): electric potential *difference* between two nodes. Think: pressure difference (always relative to a reference node, usually `GND` = 0 V).
-   - Resistance $R$ (Ohms, $\Omega$): opposition to current flow.
+1. [**Charge, Current, Voltage, Resistance**](01-charge-current-voltage-resistance.md) — $I = dQ/dt$, $V = dW/dQ$, Ohm's Law ($V = IR$), Power ($P = VI$), and resistor ratings.
 2. **Ohm's Law & Power:**
    - $V = I R$
    - Power dissipation: $P = V I = I^2 R = \frac{V^2}{R}$ (Watts). Why resistors burn up when undersized (most through-hole resistors are rated for $0.25\text{ W}$).

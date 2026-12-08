@@ -1,0 +1,14 @@
+* Practice 01: Ohm's Law & Power Dissipation DC Sweep
+* Circuit: Vin -> node 'in' -> R1 (100 Ohm) -> GND (node 0)
+
+Vin in 0 DC 5
+R1 in 0 100
+
+.dc Vin 0 12 1
+.control
+run
+let i_res = -i(Vin)
+let p_res = v(in) * i_res
+print v(in) i_res p_res
+.endc
+.end
